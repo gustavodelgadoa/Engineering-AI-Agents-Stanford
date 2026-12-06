@@ -18,3 +18,4 @@
     - Next: keep thinking and calling tools until task finished OR stopping rule triggers. 
 
 ### Key Components
+![Diagram](../Diagrams/L01-Agentic%20Systems/Agents-Key%20Components.png)
