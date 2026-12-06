@@ -14,7 +14,7 @@
 
 
 ### Agent Loops
-
 - It's an execution cycle thats wrapped around a Large Language Model, where the model repeatedly thinks -> calls tools -> observes the results -> Decides what to do next. 
-    - Next: keep thinking and calling tools  
-- 
+    - Next: keep thinking and calling tools until task finished OR stopping rule triggers. 
+
+### Key Components

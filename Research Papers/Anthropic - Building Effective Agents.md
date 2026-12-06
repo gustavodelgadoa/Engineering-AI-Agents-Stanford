@@ -1,6 +1,6 @@
 # Lecture 1: Highlights & Takeaways
 
-### Link to paper: [Anthropic - Building Effective Agents]({https://www.anthropic.com/research/building-effective-agents)
+### Link to paper: [Anthropic - Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)
 
 
 ## Trade-offs
