@@ -46,13 +46,13 @@
     
     **1. Generalization:** 
         
-        - It helps the agent generalize the scenario. 
-        - If it hasn't seen an exact scenario before, it can work out what to do from general knowledge. 
-        - It lets an agent handle situations that weren't in its training data.
+    - It helps the agent generalize the scenario. 
+    - If it hasn't seen an exact scenario before, it can work out what to do from general knowledge. 
+    - It lets an agent handle situations that weren't in its training data.
     
     **2. Alignment:** 
     
-        - It helps keep an agents actions tied to the actual goal rather than following surface patterns. 
-        - It helps make an agents behavior readable to humans, in the case its reasoning is wrong, you can see where it went wrong and correct it.
-        - Allows human to steer an agent by editing or guiding its thoughts.
+    - It helps keep an agents actions tied to the actual goal rather than following surface patterns. 
+    - It helps make an agents behavior readable to humans, in the case its reasoning is wrong, you can see where it went wrong and correct it.
+    - Allows human to steer an agent by editing or guiding its thoughts.
     
