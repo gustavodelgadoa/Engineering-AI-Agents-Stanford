@@ -16,11 +16,11 @@
 ### Agent Loops
 - It's an execution cycle thats wrapped around a Large Language Model, where the model repeatedly thinks -> calls tools -> observes the results -> Decides what to do next. 
     - Next: keep thinking and calling tools until task finished OR stopping rule triggers. 
-
+---
 ### Key Components
 ![Diagram](../Diagrams/L01-Agentic%20Systems/Agents-Key%20Components.png)
 
-
+---
 ### Planning & Reasoning - What does it mean for Large Language Models to reason & how does it help Agents? 
 - **How humans reason:** includes mental processes such as deduction, planning, and analogy that typically all humans do for different tasks.
 - **How Large Language Models reason:** includes intermediate generations that imitate various human mental processes(chain of thought).
@@ -56,3 +56,14 @@
     - It helps make an agents behavior readable to humans, in the case its reasoning is wrong, you can see where it went wrong and correct it.
     - Allows human to steer an agent by editing or guiding its thoughts.
     
+- **What are Reflexion Agents?**
+    - Its when Agents verbally reflect on task feedback signals, then maintain their own reflective text to induce better decision-making.
+    - i.e. when a person fails at something, they ask themselves why it failed, they draw up a lesson and keep it in mind for enxt time.
+    - In ordinary reinforcement learning, a failure produces a number(a reward), and the model is retrained on it, in Reflexion, a failure produces a written lesson that goes into the prompt on the next attempt.
+    - The learning happens in the text, not in the model.
+---
+### Memory - an agent that runs for a long time builds up more history than it can fit in its prompt, hence it needs a memory system outside the model.
+![Diagram](../Diagrams/L01-Agentic%20Systems/Agents-Memory.png)
+- **High level solution:** Store everything outside the model, and bring in only what matters right now.
+
+- **Generative Agents Research:** Comes from Stanfords Smallville paper, where 25 LLM driven characters living in a sim town went to work, chatted, and formed relationships, and created events without anyone scripting it. To act like believable people, each character needed memory.
